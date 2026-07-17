@@ -1,0 +1,50 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library BRFSS uses 1 concatenated paths.
+NOTE: PROC FORMAT library=BRFSS
+
+NOTE: FORMAT STATE_FMT defined (53 ranges).
+NOTE: FORMAT RURAL_FMT defined (2 ranges).
+NOTE: FORMAT URBAN_FMT defined (2 ranges).
+NOTE: FORMAT AGE_FMT defined (13 ranges).
+NOTE: FORMAT AGE20_FMT defined (4 ranges).
+NOTE: FORMAT SEX_FMT defined (2 ranges).
+NOTE: FORMAT RACE_FMT defined (6 ranges).
+NOTE: FORMAT ETHNICITY_FMT defined (2 ranges).
+NOTE: FORMAT GENHLTH_FMT defined (5 ranges).
+NOTE: FORMAT RC_GENHLTH_FMT defined (2 ranges).
+NOTE: FORMAT SDH_COLLEGE_FMT defined (2 ranges).
+NOTE: FORMAT SDH_INCOMEGT50K_FMT defined (2 ranges).
+NOTE: FORMAT SDH_EmployedFTPT_FMT defined (2 ranges).
+NOTE: FORMAT SDH_PARTNERED_FMT defined (2 ranges).
+NOTE: FORMAT SDH_QTYHOUSE_GT1_FMT defined (2 ranges).
+NOTE: FORMAT SDH_SOCSUPPORT_FMT defined (2 ranges).
+NOTE: Option FMTSEARCH changed to BRFSS.
+NOTE: DATA work.sample_resp
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote work.sample_resp (8 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=BRFSS
+
+NOTE: CNTLOUT: Exported 103 format entries to work.fmtcat
+NOTE: Option TITLE changed to BRFSS_MVP formats applied to sample respondent rows.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sex.spec.json
+NOTE: ODS plot written: freq_race.spec.json
+NOTE: ODS plot written: freq_ethnicity.spec.json
+NOTE: ODS plot written: freq_genhlth.spec.json
+NOTE: ODS plot written: freq_rfhlth.spec.json
+NOTE: ODS plot written: freq_ageg5yr.spec.json
+NOTE: ODS plot written: freq_sdh_college.spec.json
+NOTE: ODS plot written: freq_sdh_income.spec.json
+NOTE: ODS plot written: freq_sdh_employ.spec.json
+NOTE: ODS plot written: freq_sdh_partner.spec.json
+NOTE: ODS plot written: freq_sdh_house.spec.json
+NOTE: ODS plot written: freq_sdh_social.spec.json
+NOTE: PROC FREQ statement used.

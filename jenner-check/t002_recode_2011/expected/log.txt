@@ -1,0 +1,42 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260715T062217Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library BRFSS uses 1 concatenated paths.
+NOTE: Option FMTSEARCH changed to BRFSS.
+NOTE: DATA BRFSS.vet_2011
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote BRFSS.vet_2011 (8 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mscode.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: DATA BRFSS.B_2011
+
+
+NOTE: Read 8 rows from BRFSS.vet_2011.
+NOTE: Wrote BRFSS.B_2011 (8 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_b_year.spec.json
+NOTE: ODS plot written: freq_b_state.spec.json
+NOTE: ODS plot written: freq_b_ageg5yr.spec.json
+NOTE: ODS plot written: freq_b_rural.spec.json
+NOTE: ODS plot written: freq_b_sex.spec.json
+NOTE: ODS plot written: freq_b_race.spec.json
+NOTE: ODS plot written: freq_b_ethnicity.spec.json
+NOTE: ODS plot written: freq_b_genhlth.spec.json
+NOTE: ODS plot written: freq_b_rfhlth.spec.json
+NOTE: ODS plot written: freq_b_sdh_college.spec.json
+NOTE: ODS plot written: freq_b_sdh_incomegt50k.spec.json
+NOTE: ODS plot written: freq_b_sdh_employedftpt.spec.json
+NOTE: ODS plot written: freq_b_sdh_partnered.spec.json
+NOTE: ODS plot written: freq_b_sdh_qtyhouse_gt1.spec.json
+NOTE: ODS plot written: freq_b_sdh_socsupport.spec.json
+NOTE: PROC FREQ statement used.

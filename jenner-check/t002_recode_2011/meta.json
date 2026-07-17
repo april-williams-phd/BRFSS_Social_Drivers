@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_recode_2011",
+  "source_file": "CODE_2011_23_BRFSS_SDH.sas",
+  "source_blob_sha": "98475e27c3458eb23a1c0c9cdf97519f64d2ac7b",
+  "source_commit": "cace00f04abd69ad9613017acf2956d0f5664aaa",
+  "notes": "The 2011 recode block (lines 39-226 of the source): the array-based DATA step that recodes 19 BRFSS veteran-extract variables (SEQNO, _LLCPWT, _STSTR, _PSU, _STATE, AGE, SEX, _MRACE, HISPANC2, GENHLTH, _RFHLTH, EDUCA, INCOME2, EMPLOY, MARITAL, NUMADULT, EMTSUPRT, MSCODE) into the B_* social-drivers-of-health variables (age bucketing, race remap to MVP order, income >=$50K threshold, employment, partnered status, household size, social support, urban/rural from MSCODE), plus the two PROC FREQ calls that bookend it. Every array definition and IF/THEN recode rule is byte-identical to the source. Only edits: LIBNAME BRFSS points at WORK instead of the external path, and BRFSS.vet_2011 is built from 8 rows of mock respondent data (shaped like the real, confidential BRFSS veteran extract the README says is 'too large for github - available upon request') instead of being read from the real BRFSS.vet_2011 dataset."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_format_brfss_mvp",
+  "source_file": "FORMAT_BRFSS_MVP.sas",
+  "source_blob_sha": "e2724b83306832759077eaed3bd8b2ee40b397f5",
+  "source_commit": "cace00f04abd69ad9613017acf2956d0f5664aaa",
+  "notes": "Byte-identical copy of every VALUE format definition in FORMAT_BRFSS_MVP.sas (STATE_FMT, RURAL_FMT, URBAN_FMT, AGE_FMT, AGE20_FMT, SEX_FMT, RACE_FMT, ETHNICITY_FMT, GENHLTH_FMT, RC_GENHLTH_FMT, and all 5 SDH_*_FMT formats). Only edit: LIBNAME BRFSS points at WORK instead of the placeholder external path. Added 8 rows of respondent-shaped mock data (state/sex/race/ethnicity/genhlth/rfhlth/ageg5yr/SDH fields) and a PROC FREQ with FORMAT statements so the catalog built by PROC FORMAT is actually exercised, mirroring how CODE_2011_23_BRFSS_SDH.sas applies the same formats to BRFSS.B_11_23_FMT."
+}

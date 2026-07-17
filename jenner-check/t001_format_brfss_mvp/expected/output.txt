@@ -1,0 +1,88 @@
+                                  BRFSS_MVP formats applied to sample respondent rows
+
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+sex       Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+Female            4     50.00            4        50.00
+Male              4     50.00            8       100.00
+
+                                                                 Cumulative    Cumulative
+race                                   Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------------------------
+American Indian or Alaska Native               1     12.50            1        12.50
+Asian                                          1     12.50            2        25.00
+Black                                          1     12.50            3        37.50
+Native Hawaiian or Pacific Islander            1     12.50            4        50.00
+Other                                          1     12.50            5        62.50
+White                                          3     37.50            8       100.00
+
+                                                 Cumulative    Cumulative
+ethnicity              Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------
+Not Hispanic/Latino            6     75.00            6        75.00
+Hispanic/Latino                2     25.00            8       100.00
+
+                                       Cumulative    Cumulative
+genhlth      Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+Excellent            2     25.00            2        25.00
+Very Good            2     25.00            4        50.00
+Good                 2     25.00            6        75.00
+Fair                 1     12.50            7        87.50
+Poor                 1     12.50            8       100.00
+
+                                                   Cumulative    Cumulative
+rfhlth                   Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------
+Fair or Poor Health              2     25.00            2        25.00
+Good or better health            6     75.00            8       100.00
+
+                                         Cumulative    Cumulative
+ageg5yr        Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+25 to 29               1     12.50            1        12.50
+30 to 34               1     12.50            2        25.00
+40 to 44               1     12.50            3        37.50
+45 to 49               1     12.50            4        50.00
+55 to 59               1     12.50            5        62.50
+60 to 64               1     12.50            6        75.00
+70 to 74               1     12.50            7        87.50
+80 or older            1     12.50            8       100.00
+
+                                                                                 Cumulative    Cumulative
+sdh_college                                            Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------------------------------------------
+No college                                                     3     37.50            3        37.50
+Some college or technical school / College Graduate            5     62.50            8       100.00
+
+                                                             Cumulative    Cumulative
+sdh_income                         Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------
+Household Annual Income < $50K             4     50.00            4        50.00
+Household Annual Income >= $50K            4     50.00            8       100.00
+
+                                                             Cumulative    Cumulative
+sdh_employ                         Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------------
+No employment                              3     37.50            3        37.50
+Employed Full-time or Part-time            5     62.50            8       100.00
+
+                                                  Cumulative    Cumulative
+sdh_partner             Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------
+No partner                      3     37.50            3        37.50
+Married or partnered            5     62.50            8       100.00
+
+                                                       Cumulative    Cumulative
+sdh_house                    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------------------
+Lives Alone                          2     25.00            2        25.00
+Lives with other adult(s)            6     75.00            8       100.00
+
+                                                                                Cumulative    Cumulative
+sdh_social                                            Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------------------------------------------
+Does not have social and emotional support usually            3     37.50            3        37.50
+Has social and emotional support usually/always               5     62.50            8       100.00
