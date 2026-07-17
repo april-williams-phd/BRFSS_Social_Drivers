@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-07-17T02:35:00Z",
+  "_captured_run_id": "r_4757f4b6b80f473ca6399b3c6ef79a9c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote BRFSS.vet_2011 (8 rows, 18 columns).",
+    "NOTE: Wrote BRFSS.B_2011 (8 rows, 20 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

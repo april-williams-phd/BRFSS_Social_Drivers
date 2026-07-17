@@ -1,0 +1,113 @@
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+MSCODE    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+1                 4     50.00            4        50.00
+4                 2     25.00            6        75.00
+5                 2     25.00            8       100.00
+                                                   The FREQ Procedure
+
+                                    Cumulative    Cumulative
+B_YEAR    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+2011              8    100.00            8       100.00
+
+                                     Cumulative    Cumulative
+B_STATE    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+6                  2     25.00            2        25.00
+12                 2     25.00            4        50.00
+36                 2     25.00            6        75.00
+48                 2     25.00            8       100.00
+
+                                       Cumulative    Cumulative
+B_AGEG5YR    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+1                    1     12.50            1        12.50
+2                    1     12.50            2        25.00
+3                    1     12.50            3        37.50
+6                    1     12.50            4        50.00
+7                    1     12.50            5        62.50
+9                    1     12.50            6        75.00
+12                   1     12.50            7        87.50
+13                   1     12.50            8       100.00
+
+                                     Cumulative    Cumulative
+B_RURAL    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  4     50.00            4        50.00
+2                  4     50.00            8       100.00
+
+                                   Cumulative    Cumulative
+B_SEX    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------
+1                4     50.00            4        50.00
+2                4     50.00            8       100.00
+
+                                    Cumulative    Cumulative
+B_RACE    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                 1     12.50            1        12.50
+2                 1     12.50            2        25.00
+3                 1     12.50            3        37.50
+4                 2     25.00            5        62.50
+6                 2     25.00            7        87.50
+7                 1     12.50            8       100.00
+
+                                         Cumulative    Cumulative
+B_ETHNICITY    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------
+1                      2     25.00            2        25.00
+2                      6     75.00            8       100.00
+
+                                       Cumulative    Cumulative
+B_GENHLTH    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------
+1                    2     25.00            2        25.00
+2                    2     25.00            4        50.00
+3                    2     25.00            6        75.00
+4                    1     12.50            7        87.50
+5                    1     12.50            8       100.00
+
+                                      Cumulative    Cumulative
+B_RFHLTH    Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+1                   6     75.00            6        75.00
+2                   2     25.00            8       100.00
+
+                                           Cumulative    Cumulative
+B_SDH_COLLEGE    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------------
+0                        4     50.00            4        50.00
+1                        4     50.00            8       100.00
+
+                                               Cumulative    Cumulative
+B_SDH_INCOMEGT50K    Frequency    Percent     Frequency      Percent
+--------------------------------------------------------------------------
+0                            5     62.50            5        62.50
+1                            2     25.00            7        87.50
+9                            1     12.50            8       100.00
+
+                                                Cumulative    Cumulative
+B_SDH_EmployedFTPT    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+0                             4     50.00            4        50.00
+1                             4     50.00            8       100.00
+
+                                             Cumulative    Cumulative
+B_SDH_PARTNERED    Frequency    Percent     Frequency      Percent
+------------------------------------------------------------------------
+0                          4     50.00            4        50.00
+1                          4     50.00            8       100.00
+
+                                                Cumulative    Cumulative
+B_SDH_QTYHOUSE_GT1    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------------------
+0                             3     37.50            3        37.50
+1                             5     62.50            8       100.00
+
+                                              Cumulative    Cumulative
+B_SDH_SOCSUPPORT    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------------
+1                           6    100.00            6       100.00
